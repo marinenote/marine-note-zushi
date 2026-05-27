@@ -57,6 +57,10 @@
       <p class="section-en">About</p>
       <h2 class="section-title">小さなノートから、<br>ブランドは生まれる。</h2>
       <div class="about-body">
+        <p class="about-lead">
+          アイデアの走り書き、素材のメモ、誰かのひと言——<br>
+          そんな小さな記録たちが、<br class="sp-only">いつもブランドの始まりにありました。
+        </p>
         <p>
           marine note zushi は、商品企画開発・クリエイティブディレクション・ブランディング・イベントプロデュースを行う小さなスタジオです。
         </p>
@@ -112,9 +116,7 @@
 
         <article class="work-card">
           <div class="work-thumb">
-            <div class="thumb-art thumb-aya" aria-hidden="true">
-              <span>彩</span>
-            </div>
+            <img src="images/sai.png" alt="彩 マスク パッケージ" loading="lazy">
           </div>
           <div class="work-body">
             <h3 class="work-title">彩 マスク</h3>
@@ -124,10 +126,8 @@
         </article>
 
         <article class="work-card">
-          <div class="work-thumb">
-            <div class="thumb-art thumb-moon" aria-hidden="true">
-              <span class="moon"></span>
-            </div>
+          <div class="work-thumb thumb-contain">
+            <img src="images/relaxing_moon.png" alt="リラクシングムーン ロゴ" loading="lazy">
           </div>
           <div class="work-body">
             <h3 class="work-title">リラクシングムーン</h3>
@@ -138,10 +138,8 @@
         </article>
 
         <article class="work-card">
-          <div class="work-thumb">
-            <div class="thumb-art thumb-plus" aria-hidden="true">
-              <span class="plus"></span>
-            </div>
+          <div class="work-thumb thumb-contain">
+            <img src="images/plus_up.png" alt="Plus up kitchen ロゴ" loading="lazy">
           </div>
           <div class="work-body">
             <h3 class="work-title">Plus up kitchen</h3>
@@ -153,9 +151,7 @@
 
         <article class="work-card">
           <div class="work-thumb">
-            <div class="thumb-art thumb-cd" aria-hidden="true">
-              <span>CD</span>
-            </div>
+            <img src="images/creative_direction.png" alt="Creative Direction" loading="lazy">
           </div>
           <div class="work-body">
             <h3 class="work-title">Creative Direction</h3>
@@ -166,9 +162,7 @@
 
         <article class="work-card wide">
           <div class="work-thumb">
-            <div class="thumb-art thumb-music" aria-hidden="true">
-              <span class="note">♪</span>
-            </div>
+            <img src="images/music.png" alt="音楽イベント 総合プロデュース" loading="lazy">
           </div>
           <div class="work-body">
             <h3 class="work-title">音楽イベント 総合プロデュース</h3>
@@ -190,7 +184,9 @@
         商品企画・ブランディング・イベントなどのご相談は、<br>
         下記よりお気軽にお問い合わせください。
       </p>
-      <a class="contact-mail" href="mailto:info@marinenotezushi.com">info@marinenotezushi.com</a>
+      <a class="contact-mail" id="mailLink" href="#" aria-label="メールでお問い合わせ">
+        <img src="images/email.png" alt="お問い合わせ用メールアドレス">
+      </a>
       <p class="contact-note">marine note zushi ／ 神奈川県 逗子</p>
     </div>
   </section>
@@ -206,6 +202,14 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+
+  // メールアドレスは分割してbotから守る
+  (function(){
+    var u = 'hanapencil' + 8739;
+    var d = ['gmail', 'com'].join('.');
+    var link = document.getElementById('mailLink');
+    if (link) link.href = 'mailto:' + u + '@' + d;
+  })();
 
   const toggle = document.querySelector('.nav-toggle');
   const nav = document.getElementById('nav');

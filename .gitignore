@@ -3,3 +3,7 @@
 Thumbs.db
 *.log
 node_modules/
+package.json
+package-lock.json
+convert_pdfs.mjs
+generate_email_image.mjs
