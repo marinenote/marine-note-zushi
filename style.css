@@ -545,12 +545,16 @@ ul{list-style:none;margin:0;padding:0;}
   color:var(--accent);
 }
 .ev-insta{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
   font-family:var(--font-en);
   font-size:12px;
   letter-spacing:.12em;
   color:var(--gray);
   border-bottom:1px solid var(--line);
 }
+.ev-insta .insta-icon{width:15px;height:15px;flex:none;}
 .ev-role{
   font-size:12px;
   letter-spacing:.08em;
