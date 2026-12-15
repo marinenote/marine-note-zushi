@@ -4,7 +4,7 @@
 
 :root{
   --accent: #7fc1d9;
-  --gray:   #a6a6a6;
+  --gray:   #8a8a8a;
   --ink:    #57524c;
   --bg:     #ffffff;
   --bg-soft:#fafaf8;
@@ -511,7 +511,7 @@ ul{list-style:none;margin:0;padding:0;}
   letter-spacing:.05em;
   color:var(--ink);
   padding:6px 0;
-  border-bottom:1px dotted rgba(166,166,166,.35);
+  border-bottom:1px dotted rgba(138,138,138,.35);
   display:flex;
   justify-content:space-between;
   align-items:baseline;
@@ -528,6 +528,40 @@ ul{list-style:none;margin:0;padding:0;}
   letter-spacing:.18em;
   color:var(--gray);
   white-space:nowrap;
+}
+
+/* フェス：複数行表示 */
+.fest-list li{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:2px;
+  padding:10px 0;
+}
+.fest-list .ev-name{font-family:var(--font-en);font-size:15px;letter-spacing:.12em;}
+.ev-note{
+  font-size:12px;
+  letter-spacing:.08em;
+  color:var(--accent);
+}
+.ev-insta{
+  font-family:var(--font-en);
+  font-size:12px;
+  letter-spacing:.12em;
+  color:var(--gray);
+  border-bottom:1px solid var(--line);
+}
+.ev-role{
+  font-size:12px;
+  letter-spacing:.08em;
+  line-height:1.8;
+  color:var(--gray);
+  margin:-8px 0 10px 16px;
+}
+.ev-name small{
+  font-size:11px;
+  color:var(--gray);
+  margin-left:2px;
 }
 
 /* ============================================
@@ -555,6 +589,25 @@ ul{list-style:none;margin:0;padding:0;}
   max-width:100%;
   height:clamp(22px, 3vw, 32px);
 }
+.contact-sns{margin:0 0 30px;}
+.insta-link{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family:var(--font-en);
+  font-size:15px;
+  letter-spacing:.15em;
+  color:var(--ink);
+}
+.insta-icon{
+  width:20px;height:20px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.4;
+}
+.insta-icon .dot{fill:currentColor;stroke:none;}
+.footer-insta{font-size:13px;color:var(--gray);}
+.footer-insta .insta-icon{width:17px;height:17px;}
 .contact-note{
   font-size:12px;
   letter-spacing:.25em;
